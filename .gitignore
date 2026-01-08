@@ -1,0 +1,64 @@
+# ==================================================================
+# GLOBAL / SYSTEM RULES
+# ==================================================================
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==================================================================
+# SERVER (Django)
+# ==================================================================
+server/venv/
+server/env/
+server/.venv/
+server/__pycache__/
+server/*.py[cod]
+server/db.sqlite3
+server/.env
+server/static/
+server/media/
+
+# ==================================================================
+# CLIENT (React Web)
+# ==================================================================
+webclient/node_modules/
+webclient/build/
+webclient/.env.local
+webclient/.env.development.local
+webclient/.env.test.local
+webclient/.env.production.local
+webclient/npm-debug.log*
+webclient/yarn-debug.log*
+webclient/yarn-error.log*
+
+# ==================================================================
+# MOBILE (React Native)
+# ==================================================================
+mobileclient/node_modules/
+mobileclient/.expo/
+mobileclient/dist/
+
+# Android Specific
+mobileclient/android/app/build/
+mobileclient/android/.gradle/
+mobileclient/android/local.properties
+mobileclient/android/bundle/
+mobileclient/android/captures/
+mobileclient/*.keystore
+!mobileclient/debug.keystore
+
+# iOS Specific
+mobileclient/ios/build/
+mobileclient/ios/Pods/
+mobileclient/ios/.xccheckout
+mobileclient/ios/*.xcworkspace
+mobileclient/ios/*.xcuserdata
+mobileclient/ios/DerivedData/
+
+# Environment and Config
+mobileclient/.env
+mobileclient/.env.local
